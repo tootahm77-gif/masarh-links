@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>روابط مسرَّة</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f9f9f9; }
+        .container { margin-top: 50px; }
+        a {
+            display: block;
+            margin: 15px auto;
+            padding: 15px;
+            width: 250px;
+            text-decoration: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+        a:hover { background: #45a049; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>روابط مسرّة</h2>
+        <a href="https://www.instagram.com/masarh_med?igsh=MTFzMHludnlodmxpbQ%3D%3D&utm_source=qr" target="_blank">انستقرام مسرّة</a>
+        <a href="https://wa.me/966542793417" target="_blank">واتس اب مسرّة</a>
+        <a href="https://www.tiktok.com/@masarh_med?_t=ZS-904sKnAssIE&_r=1" target="_blank">تيك توك</a>
+        <a href="https://snapchat.com/t/8RD1ySvr" target="_blank">سناب شات</a>
+    </div>
+</body>
+</html>
